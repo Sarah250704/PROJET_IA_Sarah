@@ -1,0 +1,20 @@
+embedding,model,params,mean_f1_cv,std_f1_cv,is_best
+tfidf,LinearSVM,{'C': 0.1},0.9962564982336055,0.001928501507207179,False
+tfidf,LinearSVM,{'C': 0.5},0.9981260825868213,0.001214782841665361,False
+tfidf,LinearSVM,{'C': 1.0},0.9985414480701476,0.0008348537595137431,True
+tfidf,LinearSVM,{'C': 2.0},0.9985414480701476,0.0008348537595137431,False
+tfidf,LinearSVM,{'C': 5.0},0.9983328979487462,0.000834636661096127,False
+bow,RandomForest,"{'max_depth': None, 'n_estimators': 100}",0.9975034659048706,0.0010598337287360657,False
+bow,RandomForest,"{'max_depth': None, 'n_estimators': 200}",0.998335065382953,0.0005088981479073156,True
+bow,RandomForest,"{'max_depth': None, 'n_estimators': 500}",0.9977128782278329,0.001525221798943394,False
+bow,RandomForest,"{'max_depth': 20, 'n_estimators': 100}",0.9948143422603579,0.002071254293181504,False
+bow,RandomForest,"{'max_depth': 20, 'n_estimators': 200}",0.9948160657928122,0.0017288807477327237,False
+bow,RandomForest,"{'max_depth': 20, 'n_estimators': 500}",0.9952344243448579,0.0023174244094138832,False
+word2vec,KNN,"{'n_neighbors': 3, 'weights': 'uniform'}",0.9847099851847722,0.0024072632410195786,False
+word2vec,KNN,"{'n_neighbors': 3, 'weights': 'distance'}",0.9926832378552998,0.0017611538565471493,False
+word2vec,KNN,"{'n_neighbors': 5, 'weights': 'uniform'}",0.9874247853745443,0.0026880377961252286,False
+word2vec,KNN,"{'n_neighbors': 5, 'weights': 'distance'}",0.9932984196822938,0.0019480389893721,False
+word2vec,KNN,"{'n_neighbors': 9, 'weights': 'uniform'}",0.984457302134547,0.004712161498788749,False
+word2vec,KNN,"{'n_neighbors': 9, 'weights': 'distance'}",0.9937247178467189,0.00175661093052457,True
+word2vec,KNN,"{'n_neighbors': 15, 'weights': 'uniform'}",0.9827471409092693,0.0042014057681740834,False
+word2vec,KNN,"{'n_neighbors': 15, 'weights': 'distance'}",0.9935087090183197,0.002607617556047729,False

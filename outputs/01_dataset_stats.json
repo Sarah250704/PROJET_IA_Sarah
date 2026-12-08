@@ -1,0 +1,43 @@
+{
+  "n_samples": 6000,
+  "n_human": 3000,
+  "n_ai": 3000,
+  "n_duplicates": 95,
+  "class_balance_ratio": 0.5,
+  "length_global": {
+    "chars_mean": 1796.6836666666666,
+    "chars_median": 1539.0,
+    "words_mean": 318.6936666666667,
+    "words_median": 264.0
+  },
+  "length_per_class": {
+    "human": {
+      "n_chars_mean": 2342.49,
+      "n_chars_median": 2182.5,
+      "n_chars_std": 1026.64,
+      "n_words_mean": 433.9,
+      "n_words_median": 406.0,
+      "n_words_std": 190.84
+    },
+    "ai": {
+      "n_chars_mean": 1250.88,
+      "n_chars_median": 1244.5,
+      "n_chars_std": 383.25,
+      "n_words_mean": 203.49,
+      "n_words_median": 203.0,
+      "n_words_std": 62.31
+    }
+  },
+  "vocab": {
+    "human": {
+      "n_tokens": 1301703,
+      "n_types": 13995,
+      "type_token_ratio": 0.010751300411845098
+    },
+    "ai": {
+      "n_tokens": 610459,
+      "n_types": 9528,
+      "type_token_ratio": 0.015607927805143343
+    }
+  }
+}

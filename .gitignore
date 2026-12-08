@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Word temp files
+~$*.docx
+
+# Livrables (non versionnés)
+Rapport_Sarah_v2.docx
+report.md
